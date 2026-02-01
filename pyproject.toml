@@ -1,0 +1,15 @@
+[project]
+name = "personal-knowledge-assistant"
+version = "0.1.0"
+description = "Personal Knowledge Assistant - RAG-based document Q&A system"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=26.1.0",
+    "isort>=7.0.0",
+    "langchain-chroma>=1.1.0",
+    "langchain-openai>=1.1.7",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = []
